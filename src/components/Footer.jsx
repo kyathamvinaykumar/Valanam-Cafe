@@ -118,21 +118,38 @@ export default function Footer() {
                 Adikmet, Hyderabad, Telangana 500044
               </p>
               <p className="font-inter text-[0.82rem] text-amber mb-4 block">
-                <a href="tel:+919676747949" className="hover:text-parchment transition-colors duration-300">
-                  +91 96767 47949
+                <a href="tel:+919652479494" className="hover:text-parchment transition-colors duration-300">
+                  +91 96524 79494
                 </a>
               </p>
               <div className="text-[0.78rem] font-inter text-parchment/50 space-y-1">
                 <div className="font-playfair italic text-parchment/75 text-[0.82rem] mb-0.5 font-medium">
                   Opening Hours:
                 </div>
-                <div className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5">
-                  <span>Sat – Sun:</span>
-                  <span>10:30 am – 11:00 pm</span>
-                  <span>Mon – Thu:</span>
-                  <span>10:30 am – 10:30 pm</span>
-                  <span>Friday:</span>
-                  <span>10:30 am – 11:00 pm</span>
+                <div className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
+                  <span>Monday:</span>
+                  <span>10:30 AM – 10:30 PM</span>
+                  <span>Tuesday:</span>
+                  <span>10:30 AM – 10:30 PM</span>
+                  <span>Wednesday:</span>
+                  <span>10:30 AM – 10:30 PM</span>
+                  <span>Thursday:</span>
+                  <span>10:30 AM – 10:30 PM</span>
+                  <span className="self-start">Friday:</span>
+                  <div className="flex flex-col">
+                    <span>10:30 AM – 11:00 PM</span>
+                    <span className="text-[0.7rem] text-amber font-medium leading-none mt-1">Pizzas Available</span>
+                  </div>
+                  <span className="self-start">Saturday:</span>
+                  <div className="flex flex-col">
+                    <span>10:30 AM – 11:00 PM</span>
+                    <span className="text-[0.7rem] text-amber font-medium leading-none mt-1">Pizzas Available</span>
+                  </div>
+                  <span className="self-start">Sunday:</span>
+                  <div className="flex flex-col">
+                    <span>10:30 AM – 11:00 PM</span>
+                    <span className="text-[0.7rem] text-amber font-medium leading-none mt-1">Pizzas Available</span>
+                  </div>
                 </div>
               </div>
             </div>
