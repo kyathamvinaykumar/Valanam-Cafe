@@ -61,31 +61,47 @@ export default function AboutUs() {
 
             <div className="font-playfair text-[clamp(1rem,1.45vw,1.12rem)] leading-[1.9] text-parchment/90 space-y-6">
               <p className="reveal reveal-d1">
-                With a professional journey shaped by the discipline, creativity, and precision of luxury hospitality, G. Trinath is the founder of <ValanamName /> — A Fabled Kitchen.
+                With a distinguished professional journey spanning <strong className="font-medium text-parchment">15 years in the hospitality industry</strong>, shaped by culinary discipline, creativity, and the precision of luxury hospitality, <strong className="font-medium text-parchment">G. Trinath</strong> is the visionary founder behind <strong className="font-medium text-parchment"><ValanamName /> — A Fabled Kitchen</strong>.
               </p>
 
               <p className="reveal reveal-d2">
-                A former Executive Chef at Novotel Hyderabad, Trinath brings with him an understanding of professional culinary operations, refined food experiences, and the art of creating memorable moments through hospitality.
+                A hospitality professional with a <strong className="font-medium text-parchment">B.Sc. in Hotel Management</strong>, Trinath has built his expertise through years of hands-on experience in professional kitchens and luxury hospitality establishments. Over the course of his 15-year career, he has dedicated <strong className="font-medium text-parchment">9 years to the role of Sous Chef</strong>, further advancing his culinary journey to become an <strong className="font-medium text-parchment">Executive Chef at Novotel Hyderabad</strong>.
               </p>
 
               <p className="reveal reveal-d3">
-                His vision for <ValanamName /> goes beyond serving food. It is rooted in the belief that every meal should have a story, every space should have a character, and every guest should feel a sense of belonging.
+                His extensive experience has equipped him with a deep understanding of professional kitchen operations, culinary craftsmanship, menu innovation, team leadership, and the art of delivering exceptional dining experiences.
               </p>
 
               <p className="reveal">
-                Drawing inspiration from culinary craftsmanship, thoughtful presentation, and the warmth of traditional hospitality, he established <ValanamName /> as a place where food meets storytelling and dining becomes an experience.
+                For Trinath, cooking extends far beyond ingredients and flavours. It is an art of expression, hospitality is an emotion, and every dining experience is an opportunity to create something meaningful.
+              </p>
+
+              <p className="reveal">
+                Driven by a passion for culinary storytelling and a deep appreciation for traditional hospitality, he envisioned <ValanamName /> as more than just a restaurant. It is a space where flavours carry memories, every dish has a story, and every corner reflects a distinct character.
+              </p>
+
+              <p className="reveal">
+                Blending years of professional expertise with creativity, traditional influences, and refined culinary techniques, Trinath strives to create an atmosphere where food, culture, and storytelling come together to offer guests an experience that extends beyond the dining table.
+              </p>
+
+              <p className="reveal">
+                His philosophy is simple yet profound:
               </p>
 
               {/* Philosophy Pull Quote */}
               <blockquote className="reveal my-8 py-4 pl-5 border-l-2 border-amber/60 bg-amber/[0.03] rounded-r-[6px]">
-                <p className="italic text-[clamp(1.1rem,1.8vw,1.35rem)] text-amber leading-[1.65]">
-                  At <ValanamName />, his philosophy is simple: Create with passion, serve with purpose, and make every experience worth remembering.
+                <p className="italic font-medium text-[clamp(1.1rem,1.8vw,1.35rem)] text-amber leading-[1.65]">
+                  Create with passion. Craft with precision. Serve with purpose. And make every experience worth remembering.
                 </p>
               </blockquote>
 
+              <p className="reveal">
+                Under his vision, <strong className="font-medium text-parchment"><ValanamName /> — A Fabled Kitchen</strong> stands as an expression of culinary artistry, heartfelt hospitality, and the belief that the finest meals are not just tasted, but experienced.
+              </p>
+
               {/* Closing Statement */}
               <div className="reveal pt-6 mt-4 border-t border-royalLine/20">
-                <p className="font-playfair italic text-[clamp(1.15rem,1.9vw,1.4rem)] text-parchment leading-[1.65]">
+                <p className="font-playfair italic font-medium text-[clamp(1.15rem,1.9vw,1.4rem)] text-parchment leading-[1.65]">
                   <ValanamName /> is not just a kitchen. It is a story told through food, people, and experiences.
                 </p>
               </div>
