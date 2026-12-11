@@ -4,7 +4,7 @@ import Navbar from './components/Navbar';
 import Home from './pages/Home';
 import Gallery from './pages/Gallery';
 import Visit from './pages/Visit';
-import Blog from './pages/Blog';
+import AboutUs from './pages/AboutUs';
 import Discover from './pages/Discover';
 import Footer from './components/Footer';
 import CustomCursor from './components/CustomCursor';
@@ -162,7 +162,7 @@ export default function App() {
             <Route path="/story" element={<Home />} />
             <Route path="/gallery" element={<Gallery onImageClick={setLightboxImage} />} />
             <Route path="/visit" element={<Visit />} />
-            <Route path="/blog" element={<Blog />} />
+            <Route path="/about" element={<AboutUs />} />
             <Route path="/ai" element={<Discover />} />
             <Route path="*" element={<Discover />} />
           </Routes>
@@ -194,7 +194,7 @@ export default function App() {
           </span>
           <img
             src={lightboxImage}
-            alt="Valanam Kitchen cozy interior ambience and food gallery view"
+            alt="Valanam™ Kitchen cozy interior ambience and food gallery view"
             className="m-auto block max-w-[90%] max-h-[85dvh] object-contain rounded-[4px] shadow-[0_10px_40px_rgba(0,0,0,0.5)] lightbox__content"
             onClick={(e) => e.stopPropagation()} // Prevent closing when clicking the image itself
           />

@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import ValanamName from './ValanamName';
 
 export default function StorySection() {
   const sectionRef = useRef(null);
@@ -60,7 +61,7 @@ export default function StorySection() {
             "Some meals should not travel."
           </h2>
           <p className="reveal reveal-d1 font-playfair text-[clamp(1rem,1.5vw,1.15rem)] leading-[1.9] text-parchment mb-8">
-            Valanam is not a name chosen for sound. It comes from an old South Indian word — the
+            <ValanamName /> is not a name chosen for sound. It comes from an old South Indian word — the
             rain-bearing cloud. The gathering cloud. Not the storm. Not the downpour. The quiet, dark cloud that moves
             slowly across an afternoon, draws people under shelter, and leaves the air softer than it found it. That is what
             we are trying to be.
@@ -86,7 +87,7 @@ export default function StorySection() {
             a good evening. They are the entire point.
           </p>
           <blockquote className="reveal block max-w-[560px] mx-auto mt-[60px] mb-0 text-right font-playfair italic text-[clamp(1.2rem,2vw,1.6rem)] text-amber border-r-[3px] border-amber pr-6 leading-[1.5]">
-            "Valanam comes slowly. Gathers people. Changes the mood. Makes you stay."
+            "<ValanamName /> comes slowly. Gathers people. Changes the mood. Makes you stay."
           </blockquote>
           <span className="reveal block text-center mt-[48px] font-inter text-[0.78rem] tracking-[0.4em] text-parchment uppercase opacity-70">
             A Fabled Kitchen. Hyderabad.

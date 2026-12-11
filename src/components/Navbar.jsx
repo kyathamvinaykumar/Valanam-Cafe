@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, NavLink } from 'react-router-dom';
+import ValanamName from './ValanamName';
 
 export default function Navbar({ isOpen, setIsOpen }) {
   const [isSolid, setIsSolid] = useState(false);
@@ -40,7 +41,7 @@ export default function Navbar({ isOpen, setIsOpen }) {
       <Link to="/" className="flex items-center gap-[10px]" onClick={closeNav}>
         <img
           src="/valanam-new-logo.png"
-          alt="Valanam Kitchen Logo - Café and Restaurant in Hyderabad"
+          alt="Valanam™ Kitchen Logo - Café and Restaurant in Hyderabad"
           className="h-[80px] w-auto block"
           onError={(e) => {
             e.currentTarget.style.display = 'none';
@@ -48,7 +49,7 @@ export default function Navbar({ isOpen, setIsOpen }) {
         />
         <div className="flex flex-col justify-center">
           <span className="font-playfair text-[1.2rem] tracking-[0.2em] text-parchment leading-[1.1]">
-            VALANAM
+            <ValanamName upper sizeClassName="text-[0.65em]" supClassName="font-semibold -ml-[0.08em]" />
           </span>
           <span className="font-playfair italic text-[0.65rem] tracking-[0.05em] text-amber mt-[2px]">
             A Fabled Kitchen
@@ -72,8 +73,8 @@ export default function Navbar({ isOpen, setIsOpen }) {
           </NavLink>
         </li>
         <li>
-          <NavLink to="/blog" onClick={closeNav} className={getNavLinkClass}>
-            Blog
+          <NavLink to="/about" onClick={closeNav} className={getNavLinkClass}>
+            About Us
           </NavLink>
         </li>
         <li>

@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import ValanamName from './ValanamName';
 
 export default function Footer() {
   const handleVisitClick = () => {
@@ -20,7 +21,7 @@ export default function Footer() {
               <div className="relative overflow-hidden rounded-full mb-[20px] aspect-square flex-shrink-0" style={{ height: '160px', width: '160px' }}>
                 <img
                   src="/valanam-new-logo.png"
-                  alt="Valanam Kitchen Logo - Café and Restaurant in Hyderabad"
+                  alt="Valanam™ Kitchen Logo - Café and Restaurant in Hyderabad"
                   className="w-full h-full object-cover scale-[1.35] aspect-square flex-shrink-0"
                   onError={(e) => {
                     e.currentTarget.style.display = 'none';
@@ -28,7 +29,7 @@ export default function Footer() {
                 />
               </div>
               <div className="font-playfair text-[1.35rem] tracking-[0.1em] text-parchment leading-tight">
-                Valanam Kitchen
+                <ValanamName /> Kitchen
               </div>
               <p className="font-playfair italic text-[0.85rem] text-parchment/60 leading-relaxed mt-[12px] mb-[20px]">
                 "Where stories simmer, and flavors linger."
@@ -96,8 +97,8 @@ export default function Footer() {
                 <Link to="/gallery" className="text-parchment/50 hover:text-amber transition-colors duration-300">
                   Gallery
                 </Link>
-                <Link to="/blog" className="text-parchment/50 hover:text-amber transition-colors duration-300">
-                  Blog
+                <Link to="/about" className="text-parchment/50 hover:text-amber transition-colors duration-300">
+                  About Us
                 </Link>
                 <Link to="/visit" onClick={handleVisitClick} className="text-parchment/50 hover:text-amber transition-colors duration-300">
                   Visit Us
@@ -111,7 +112,7 @@ export default function Footer() {
             {/* Column 3: Visit Valanam */}
             <div className="flex flex-col items-start">
               <h4 className="font-playfair text-[0.92rem] text-amber tracking-[0.15em] uppercase mb-4 font-medium">
-                Visit Valanam
+                Visit <ValanamName supClassName="-ml-[0.08em]" />
               </h4>
               <p className="font-playfair italic text-[0.85rem] text-parchment/70 leading-relaxed mb-3">
                 Vidya Nagar, Vigyanapuri Colony,<br />
@@ -173,7 +174,7 @@ export default function Footer() {
                     filter: 'sepia(0.4) contrast(0.9) brightness(0.85)',
                   }}
                   loading="lazy"
-                  title="Valanam Kitchen location"
+                  title="Valanam™ Kitchen location"
                 ></iframe>
               </div>
             </div>
@@ -186,10 +187,10 @@ export default function Footer() {
           {/* Bottom Centered Closing Section */}
           <div className="pt-10 pb-4 flex flex-col items-center justify-center text-center w-full">
             <div className="font-playfair italic text-[0.96rem] text-parchment/80 tracking-wide">
-              Valanam Kitchen • Adikmet, Hyderabad
+              <ValanamName /> Kitchen • Adikmet, Hyderabad
             </div>
             <div className="mt-3 font-inter text-[0.76rem] tracking-[0.05em] uppercase text-parchment/60">
-              © Valanam Kitchen. All Rights Reserved.
+              © <ValanamName /> Kitchen. All Rights Reserved.
             </div>
           </div>
         </div>

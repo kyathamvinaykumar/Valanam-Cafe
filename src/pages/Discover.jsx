@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import ValanamName from '../components/ValanamName';
 
 export default function Discover() {
   return (
@@ -8,7 +9,7 @@ export default function Discover() {
         This page is still brewing.
       </h1>
       <p className="reveal reveal-d2 font-playfair text-[clamp(1rem,1.5vw,1.15rem)] leading-[1.8] text-parchment/70 max-w-[500px] mb-10">
-        Some good things take time — like a slow-cooked stew or a story worth telling. This corner of Valanam isn't ready yet.
+        Some good things take time — like a slow-cooked stew or a story worth telling. This corner of <ValanamName /> isn't ready yet.
       </p>
       <div className="reveal reveal-d3 w-[60px] h-[1px] bg-amber/40 mb-10"></div>
       <Link
